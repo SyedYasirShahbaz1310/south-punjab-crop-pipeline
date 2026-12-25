@@ -1,0 +1,17 @@
+19:06:10 | INFO    | Preloading 5 real Sentinel-2 L2A districts (1024x1024 px each) ...
+19:06:43 | INFO    | Numba warmup complete | layer=omp | max_threads=4 | core_list=[1, 2, 4]
+19:06:43 | INFO    | Measured overhead: io+rasterize=0.1205s/tile | ckpt_fsync=0.0064s/tile | merge=0.000096s/tile
+19:06:48 | INFO    | [Strong-OMP] P=1 threads | 40 tiles (41.94M px) | median=0.8530s ± 0.1011s
+19:06:52 | INFO    | [Strong-OMP] P=2 threads | 40 tiles (41.94M px) | median=0.7218s ± 0.1129s
+19:06:58 | INFO    | [Strong-OMP] P=4 threads | 40 tiles (41.94M px) | median=0.8090s ± 0.5776s
+19:06:59 | INFO    | [Weak-OMP]   P=1 threads | 10 tiles (10.49M px) | median=0.3489s ± 0.0400s
+19:07:01 | INFO    | [Weak-OMP]   P=2 threads | 20 tiles (20.97M px) | median=0.4261s ± 0.0427s
+19:07:06 | INFO    | [Weak-OMP]   P=4 threads | 40 tiles (41.94M px) | median=0.7817s ± 0.3261s
+19:07:27 | INFO    | [Strong-MP]  P=1 workers | 20 tiles (20.97M px) | median=4.2504s ± 0.9968s
+19:07:31 | INFO    | [Weak-MP]    P=1 workers | 5 tiles (5.24M px) | median=0.8913s ± 0.2912s
+19:07:48 | INFO    | [Strong-MP]  P=2 workers | 20 tiles (20.97M px) | median=2.2406s ± 0.1824s
+19:07:51 | INFO    | [Weak-MP]    P=2 workers | 10 tiles (10.49M px) | median=0.8307s ± 0.0824s
+19:08:13 | INFO    | [Strong-MP]  P=4 workers | 20 tiles (20.97M px) | median=2.0785s ± 0.5141s
+19:08:22 | INFO    | [Weak-MP]    P=4 workers | 20 tiles (20.97M px) | median=2.3386s ± 0.2208s
+19:08:24 | INFO    | Analytical Model Fit: R^2=0.8453 | RMSE=0.4292s | MAPE=22.02%
+19:08:38 | INFO    | Saved 4 publication-quality 300 DPI plots into C:\Users\yasir\Downloads\south-punjab-crop-pipeline\results\plots

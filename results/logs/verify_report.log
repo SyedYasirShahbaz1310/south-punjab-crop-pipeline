@@ -1,0 +1,23 @@
+==============================================================================================
+NUMERICAL EQUIVALENCE VERIFICATION REPORT  |  STATUS: PASSED  (tol = 1.0e-05)
+==============================================================================================
+Serial output   : C:\Users\yasir\Downloads\south-punjab-crop-pipeline\results\serial_output.json (numpy_single_thread, 4.635s)
+Parallel output : C:\Users\yasir\Downloads\south-punjab-crop-pipeline\results\parallel_output.json (multiprocessing_dynamic_master_worker, 14.129s)
+Observed wall-time ratio (serial/parallel): 0.33x  (single-run smoke timing)
+----------------------------------------------------------------------------------------------
+District              ValidPx   SerialMean  ParallelMean    MaxAbsErr   Status
+----------------------------------------------------------------------------------------------
+Bahawalpur          1,048,576   0.31787956    0.31787956    5.551e-17     PASS
+Dera Ghazi Khan     1,048,416   0.31551168    0.31551168    5.551e-17     PASS
+Multan              1,048,576   0.34135492    0.34135492    1.110e-16     PASS
+Muzaffargarh        1,048,576   0.25001794    0.25001794    5.551e-17     PASS
+Rahim Yar Khan      1,048,576   0.43059564    0.43059564    1.110e-16     PASS
+----------------------------------------------------------------------------------------------
+Per-Field Error Summary (300 fields checked):
+  mean_ndvi     max_abs_err = 1.776e-15   rmse = 4.363e-16
+  min_ndvi      max_abs_err = 0.000e+00   rmse = 0.000e+00
+  max_ndvi      max_abs_err = 0.000e+00   rmse = 0.000e+00
+  std_ndvi      max_abs_err = 5.829e-16   rmse = 1.311e-16
+Worst field diff: MLT-021.mean_ndvi = 1.776e-15 (serial=0.5639091869841247, parallel=0.563909186984123)
+Integer count mismatches: 0 | Alert mismatches: 0 | Flagged fields: serial=76, parallel=76 (exact_match=True)
+==============================================================================================

@@ -1,0 +1,9 @@
+19:10:21 | INFO    | Started 3 FastAPI replicas on ports [8001, 8002, 8003]
+19:10:27 | INFO    | Started local async round-robin load balancer at http://127.0.0.1:8000
+19:10:33 | INFO    | Concurrency=  1 | reqs= 300 | RPS=   55.4 | P50= 17.50ms | P95= 22.69ms | P99= 28.19ms | err=0.00% | replicas={'api-replica-1': 100, 'api-replica-2': 100, 'api-replica-3': 100}
+19:10:37 | INFO    | Concurrency=  5 | reqs= 300 | RPS=   83.3 | P50= 58.13ms | P95= 67.98ms | P99=102.35ms | err=0.00% | replicas={'api-replica-1': 100, 'api-replica-2': 100, 'api-replica-3': 100}
+19:10:43 | INFO    | Concurrency= 10 | reqs= 300 | RPS=   49.6 | P50=149.90ms | P95=372.08ms | P99=681.53ms | err=0.00% | replicas={'api-replica-1': 100, 'api-replica-2': 100, 'api-replica-3': 100}
+19:10:50 | INFO    | Concurrency= 25 | reqs= 300 | RPS=   42.9 | P50=417.68ms | P95=1460.73ms | P99=2105.40ms | err=0.00% | replicas={'api-replica-1': 100, 'api-replica-2': 100, 'api-replica-3': 100}
+19:10:56 | INFO    | Concurrency= 50 | reqs= 300 | RPS=   50.0 | P50=716.92ms | P95=2435.54ms | P99=3335.92ms | err=0.00% | replicas={'api-replica-1': 100, 'api-replica-2': 100, 'api-replica-3': 100}
+19:11:05 | INFO    | Concurrency=100 | reqs= 400 | RPS=   43.6 | P50=1452.43ms | P95=5863.33ms | P99=7723.76ms | err=0.00% | replicas={'api-replica-1': 133, 'api-replica-2': 134, 'api-replica-3': 133}
+19:11:05 | INFO    | Stopped local 3-replica cluster cleanly.

@@ -1,0 +1,3 @@
+18:59:21 | INFO    | [Checkpoint] Cleared checkpoint directory: C:\Users\yasir\Downloads\south-punjab-crop-pipeline\data\checkpoints\default
+18:59:21 | INFO    | Hybrid pipeline start | backend=multiprocessing_dynamic_master_worker | workers=2 | numba_threads=2 | tiles=80 (skipped=0, pending=80)
+18:59:35 | INFO    | Hybrid pipeline completed cleanly in 14.129s | Saved -> C:\Users\yasir\Downloads\south-punjab-crop-pipeline\results\parallel_output.json

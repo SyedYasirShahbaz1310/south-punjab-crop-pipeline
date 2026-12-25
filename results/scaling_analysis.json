@@ -1,0 +1,446 @@
+{
+  "host": {
+    "logical_cpus": 4,
+    "numba_version": "0.68.1",
+    "numba_threading_layer": "omp",
+    "repeats_omp": 5,
+    "repeats_mp": 4
+  },
+  "model_parameters": {
+    "t_comp_per_px_s": 2.033794641517761e-08,
+    "t_io_per_px_s": 1.1494426727098883e-07,
+    "t_merge_per_tile_s": 9.627900013583712e-05,
+    "t_ckpt_fsync_per_tile_s": 0.006390349997673184,
+    "t_ipc_per_tile_s": 0.07056873100067604,
+    "mem_bw_alpha": 0.9311026557945565,
+    "amdahl_serial_fraction": 0.03638627756488781
+  },
+  "model_fit": {
+    "r2": 0.8453473738716881,
+    "rmse_s": 0.4292238489413187,
+    "mape_pct": 22.015229814261737
+  },
+  "strong_scaling": [
+    {
+      "cores": 1,
+      "omp_pixels_m": 41.94,
+      "omp_time_s": 0.853,
+      "omp_std_s": 0.1011,
+      "omp_speedup": 1.0,
+      "omp_efficiency_pct": 100.0,
+      "mp_pixels_m": 20.97,
+      "mp_time_s": 4.2504,
+      "mp_std_s": 0.9968,
+      "mp_speedup": 1.0,
+      "mp_efficiency_pct": 100.0
+    },
+    {
+      "cores": 2,
+      "omp_pixels_m": 41.94,
+      "omp_time_s": 0.7218,
+      "omp_std_s": 0.1129,
+      "omp_speedup": 1.182,
+      "omp_efficiency_pct": 59.09,
+      "mp_pixels_m": 20.97,
+      "mp_time_s": 2.2406,
+      "mp_std_s": 0.1824,
+      "mp_speedup": 1.897,
+      "mp_efficiency_pct": 94.85
+    },
+    {
+      "cores": 4,
+      "omp_pixels_m": 41.94,
+      "omp_time_s": 0.809,
+      "omp_std_s": 0.5776,
+      "omp_speedup": 1.054,
+      "omp_efficiency_pct": 26.36,
+      "mp_pixels_m": 20.97,
+      "mp_time_s": 2.0785,
+      "mp_std_s": 0.5141,
+      "mp_speedup": 2.045,
+      "mp_efficiency_pct": 51.12
+    }
+  ],
+  "weak_scaling": [
+    {
+      "cores": 1,
+      "omp_pixels_m": 10.49,
+      "omp_time_s": 0.3489,
+      "omp_std_s": 0.04,
+      "omp_weak_eff_pct": 100.0,
+      "mp_pixels_m": 5.24,
+      "mp_time_s": 0.8913,
+      "mp_std_s": 0.2912,
+      "mp_weak_eff_pct": 100.0
+    },
+    {
+      "cores": 2,
+      "omp_pixels_m": 20.97,
+      "omp_time_s": 0.4261,
+      "omp_std_s": 0.0427,
+      "omp_weak_eff_pct": 81.89,
+      "mp_pixels_m": 10.49,
+      "mp_time_s": 0.8307,
+      "mp_std_s": 0.0824,
+      "mp_weak_eff_pct": 107.3
+    },
+    {
+      "cores": 4,
+      "omp_pixels_m": 41.94,
+      "omp_time_s": 0.7817,
+      "omp_std_s": 0.3261,
+      "omp_weak_eff_pct": 44.64,
+      "mp_pixels_m": 20.97,
+      "mp_time_s": 2.3386,
+      "mp_std_s": 0.2208,
+      "mp_weak_eff_pct": 38.11
+    }
+  ],
+  "model_vs_actual": [
+    {
+      "experiment": "strong",
+      "mode": "omp_in_mem",
+      "cores": 1,
+      "tiles": 40,
+      "pixels_m": 41.94,
+      "measured_s": 0.853,
+      "predicted_s": 0.8569,
+      "t_compute_s": 0.853,
+      "t_io_s": 0.0,
+      "t_comm_s": 0.0,
+      "t_serial_s": 0.0039,
+      "abs_err_s": 0.0039,
+      "rel_err_pct": 0.45
+    },
+    {
+      "experiment": "weak",
+      "mode": "omp_in_mem",
+      "cores": 1,
+      "tiles": 10,
+      "pixels_m": 10.49,
+      "measured_s": 0.3489,
+      "predicted_s": 0.2142,
+      "t_compute_s": 0.2133,
+      "t_io_s": 0.0,
+      "t_comm_s": 0.0,
+      "t_serial_s": 0.001,
+      "abs_err_s": 0.1347,
+      "rel_err_pct": 38.61
+    },
+    {
+      "experiment": "strong",
+      "mode": "mp_local",
+      "cores": 1,
+      "tiles": 20,
+      "pixels_m": 20.97,
+      "measured_s": 4.2504,
+      "predicted_s": 4.2504,
+      "t_compute_s": 0.4265,
+      "t_io_s": 2.4106,
+      "t_comm_s": 1.4114,
+      "t_serial_s": 0.0019,
+      "abs_err_s": 0.0,
+      "rel_err_pct": 0.0
+    },
+    {
+      "experiment": "weak",
+      "mode": "mp_local",
+      "cores": 1,
+      "tiles": 5,
+      "pixels_m": 5.24,
+      "measured_s": 0.8913,
+      "predicted_s": 1.0626,
+      "t_compute_s": 0.1066,
+      "t_io_s": 0.6026,
+      "t_comm_s": 0.3528,
+      "t_serial_s": 0.0005,
+      "abs_err_s": 0.1713,
+      "rel_err_pct": 19.22
+    },
+    {
+      "experiment": "strong",
+      "mode": "omp_in_mem",
+      "cores": 2,
+      "tiles": 40,
+      "pixels_m": 41.94,
+      "measured_s": 0.7218,
+      "predicted_s": 0.8275,
+      "t_compute_s": 0.8236,
+      "t_io_s": 0.0,
+      "t_comm_s": 0.0,
+      "t_serial_s": 0.0039,
+      "abs_err_s": 0.1057,
+      "rel_err_pct": 14.64
+    },
+    {
+      "experiment": "weak",
+      "mode": "omp_in_mem",
+      "cores": 2,
+      "tiles": 20,
+      "pixels_m": 20.97,
+      "measured_s": 0.4261,
+      "predicted_s": 0.4138,
+      "t_compute_s": 0.4118,
+      "t_io_s": 0.0,
+      "t_comm_s": 0.0,
+      "t_serial_s": 0.0019,
+      "abs_err_s": 0.0123,
+      "rel_err_pct": 2.89
+    },
+    {
+      "experiment": "strong",
+      "mode": "mp_local",
+      "cores": 2,
+      "tiles": 20,
+      "pixels_m": 20.97,
+      "measured_s": 2.2406,
+      "predicted_s": 3.2862,
+      "t_compute_s": 0.4118,
+      "t_io_s": 1.4609,
+      "t_comm_s": 1.4115,
+      "t_serial_s": 0.0019,
+      "abs_err_s": 1.0456,
+      "rel_err_pct": 46.67
+    },
+    {
+      "experiment": "weak",
+      "mode": "mp_local",
+      "cores": 2,
+      "tiles": 10,
+      "pixels_m": 10.49,
+      "measured_s": 0.8307,
+      "predicted_s": 1.6431,
+      "t_compute_s": 0.2059,
+      "t_io_s": 0.7305,
+      "t_comm_s": 0.7058,
+      "t_serial_s": 0.001,
+      "abs_err_s": 0.8125,
+      "rel_err_pct": 97.81
+    },
+    {
+      "experiment": "strong",
+      "mode": "omp_in_mem",
+      "cores": 4,
+      "tiles": 40,
+      "pixels_m": 41.94,
+      "measured_s": 0.809,
+      "predicted_s": 0.8128,
+      "t_compute_s": 0.809,
+      "t_io_s": 0.0,
+      "t_comm_s": 0.0,
+      "t_serial_s": 0.0039,
+      "abs_err_s": 0.0039,
+      "rel_err_pct": 0.48
+    },
+    {
+      "experiment": "weak",
+      "mode": "omp_in_mem",
+      "cores": 4,
+      "tiles": 40,
+      "pixels_m": 41.94,
+      "measured_s": 0.7817,
+      "predicted_s": 0.8128,
+      "t_compute_s": 0.809,
+      "t_io_s": 0.0,
+      "t_comm_s": 0.0,
+      "t_serial_s": 0.0039,
+      "abs_err_s": 0.0311,
+      "rel_err_pct": 3.98
+    },
+    {
+      "experiment": "strong",
+      "mode": "mp_local",
+      "cores": 4,
+      "tiles": 20,
+      "pixels_m": 20.97,
+      "measured_s": 2.0785,
+      "predicted_s": 2.6351,
+      "t_compute_s": 0.4045,
+      "t_io_s": 0.8171,
+      "t_comm_s": 1.4116,
+      "t_serial_s": 0.0019,
+      "abs_err_s": 0.5566,
+      "rel_err_pct": 26.78
+    },
+    {
+      "experiment": "weak",
+      "mode": "mp_local",
+      "cores": 4,
+      "tiles": 20,
+      "pixels_m": 20.97,
+      "measured_s": 2.3386,
+      "predicted_s": 2.6351,
+      "t_compute_s": 0.4045,
+      "t_io_s": 0.8171,
+      "t_comm_s": 1.4116,
+      "t_serial_s": 0.0019,
+      "abs_err_s": 0.2966,
+      "rel_err_pct": 12.68
+    }
+  ],
+  "south_punjab_11_districts_projection": {
+    "district_count": 11,
+    "total_area_km2": 99580,
+    "total_pixels_10m": 995800000,
+    "total_tiles_1024px": 954,
+    "est_total_compressed_gb_per_pass": 2.84,
+    "pricing_assumption": "Illustrative AWS EC2 c6i.xlarge (4 vCPU, 8 GiB, $0.17/hr, 60s min billing)",
+    "districts": [
+      {
+        "district": "Multan",
+        "division": "Multan",
+        "approx_area_km2": 3720,
+        "pixels_10m": 37200000,
+        "tiles_1024px": 36,
+        "est_compressed_s2_mb": 109.8
+      },
+      {
+        "district": "Khanewal",
+        "division": "Multan",
+        "approx_area_km2": 4349,
+        "pixels_10m": 43490000,
+        "tiles_1024px": 42,
+        "est_compressed_s2_mb": 128.1
+      },
+      {
+        "district": "Vehari",
+        "division": "Multan",
+        "approx_area_km2": 4364,
+        "pixels_10m": 43640000,
+        "tiles_1024px": 42,
+        "est_compressed_s2_mb": 128.1
+      },
+      {
+        "district": "Lodhran",
+        "division": "Multan",
+        "approx_area_km2": 2778,
+        "pixels_10m": 27780000,
+        "tiles_1024px": 27,
+        "est_compressed_s2_mb": 82.3
+      },
+      {
+        "district": "Bahawalpur",
+        "division": "Bahawalpur",
+        "approx_area_km2": 24830,
+        "pixels_10m": 248300000,
+        "tiles_1024px": 237,
+        "est_compressed_s2_mb": 722.8
+      },
+      {
+        "district": "Bahawalnagar",
+        "division": "Bahawalpur",
+        "approx_area_km2": 8878,
+        "pixels_10m": 88780000,
+        "tiles_1024px": 85,
+        "est_compressed_s2_mb": 259.2
+      },
+      {
+        "district": "Rahim Yar Khan",
+        "division": "Bahawalpur",
+        "approx_area_km2": 11880,
+        "pixels_10m": 118800000,
+        "tiles_1024px": 114,
+        "est_compressed_s2_mb": 347.7
+      },
+      {
+        "district": "Dera Ghazi Khan",
+        "division": "Dera Ghazi Khan",
+        "approx_area_km2": 11922,
+        "pixels_10m": 119220000,
+        "tiles_1024px": 114,
+        "est_compressed_s2_mb": 347.7
+      },
+      {
+        "district": "Muzaffargarh",
+        "division": "Dera Ghazi Khan",
+        "approx_area_km2": 8249,
+        "pixels_10m": 82490000,
+        "tiles_1024px": 79,
+        "est_compressed_s2_mb": 240.9
+      },
+      {
+        "district": "Layyah",
+        "division": "Dera Ghazi Khan",
+        "approx_area_km2": 6291,
+        "pixels_10m": 62910000,
+        "tiles_1024px": 60,
+        "est_compressed_s2_mb": 183.0
+      },
+      {
+        "district": "Rajanpur",
+        "division": "Dera Ghazi Khan",
+        "approx_area_km2": 12319,
+        "pixels_10m": 123190000,
+        "tiles_1024px": 118,
+        "est_compressed_s2_mb": 359.9
+      }
+    ],
+    "cluster_configs": [
+      {
+        "nodes_c6i_xlarge": 1,
+        "total_vcpus": 4,
+        "compute_s": 5.06,
+        "io_s": 28.62,
+        "ckpt_s": 6.1,
+        "comm_gige_s": 0.524,
+        "comm_ib_s": 0.0081,
+        "total_gige_s": 40.39,
+        "total_ib_s": 39.87,
+        "est_weekly_cost_usd": 0.0028,
+        "est_annual_52wk_cost_usd": 0.15
+      },
+      {
+        "nodes_c6i_xlarge": 2,
+        "total_vcpus": 8,
+        "compute_s": 2.53,
+        "io_s": 14.31,
+        "ckpt_s": 6.1,
+        "comm_gige_s": 0.524,
+        "comm_ib_s": 0.0081,
+        "total_gige_s": 23.55,
+        "total_ib_s": 23.04,
+        "est_weekly_cost_usd": 0.0057,
+        "est_annual_52wk_cost_usd": 0.29
+      },
+      {
+        "nodes_c6i_xlarge": 4,
+        "total_vcpus": 16,
+        "compute_s": 1.27,
+        "io_s": 14.31,
+        "ckpt_s": 6.1,
+        "comm_gige_s": 0.525,
+        "comm_ib_s": 0.0082,
+        "total_gige_s": 22.29,
+        "total_ib_s": 21.77,
+        "est_weekly_cost_usd": 0.0113,
+        "est_annual_52wk_cost_usd": 0.59
+      },
+      {
+        "nodes_c6i_xlarge": 8,
+        "total_vcpus": 32,
+        "compute_s": 0.63,
+        "io_s": 14.31,
+        "ckpt_s": 6.1,
+        "comm_gige_s": 0.525,
+        "comm_ib_s": 0.0082,
+        "total_gige_s": 21.65,
+        "total_ib_s": 21.14,
+        "est_weekly_cost_usd": 0.0227,
+        "est_annual_52wk_cost_usd": 1.18
+      },
+      {
+        "nodes_c6i_xlarge": 16,
+        "total_vcpus": 64,
+        "compute_s": 0.32,
+        "io_s": 14.31,
+        "ckpt_s": 6.1,
+        "comm_gige_s": 0.526,
+        "comm_ib_s": 0.0082,
+        "total_gige_s": 21.34,
+        "total_ib_s": 20.82,
+        "est_weekly_cost_usd": 0.0453,
+        "est_annual_52wk_cost_usd": 2.36
+      }
+    ]
+  }
+}

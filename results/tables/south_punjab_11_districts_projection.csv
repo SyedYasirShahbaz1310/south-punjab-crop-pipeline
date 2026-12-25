@@ -1,0 +1,12 @@
+district,division,approx_area_km2,pixels_10m,tiles_1024px,est_compressed_s2_mb
+Multan,Multan,3720,37200000,36,109.8
+Khanewal,Multan,4349,43490000,42,128.1
+Vehari,Multan,4364,43640000,42,128.1
+Lodhran,Multan,2778,27780000,27,82.3
+Bahawalpur,Bahawalpur,24830,248300000,237,722.8
+Bahawalnagar,Bahawalpur,8878,88780000,85,259.2
+Rahim Yar Khan,Bahawalpur,11880,118800000,114,347.7
+Dera Ghazi Khan,Dera Ghazi Khan,11922,119220000,114,347.7
+Muzaffargarh,Dera Ghazi Khan,8249,82490000,79,240.9
+Layyah,Dera Ghazi Khan,6291,62910000,60,183.0
+Rajanpur,Dera Ghazi Khan,12319,123190000,118,359.9

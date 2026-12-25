@@ -1,0 +1,121 @@
+{
+  "topology": "3 FastAPI Replicas + Local Async Round-Robin LB",
+  "base_url": "http://127.0.0.1:8000",
+  "endpoints": [
+    "/health",
+    "/api/districts/stats",
+    "/api/districts/stats?district=multan",
+    "/api/alerts",
+    "/api/alerts?level=critical_stress"
+  ],
+  "tiers": [
+    {
+      "concurrency": 1,
+      "total_requests": 300,
+      "duration_s": 5.413,
+      "requests_per_sec": 55.42,
+      "mean_ms": 17.96,
+      "p50_ms": 17.5,
+      "p95_ms": 22.69,
+      "p99_ms": 28.19,
+      "max_ms": 30.66,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "replica_distribution": {
+        "api-replica-1": 100,
+        "api-replica-2": 100,
+        "api-replica-3": 100
+      }
+    },
+    {
+      "concurrency": 5,
+      "total_requests": 300,
+      "duration_s": 3.603,
+      "requests_per_sec": 83.26,
+      "mean_ms": 59.56,
+      "p50_ms": 58.13,
+      "p95_ms": 67.98,
+      "p99_ms": 102.35,
+      "max_ms": 134.75,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "replica_distribution": {
+        "api-replica-1": 100,
+        "api-replica-2": 100,
+        "api-replica-3": 100
+      }
+    },
+    {
+      "concurrency": 10,
+      "total_requests": 300,
+      "duration_s": 6.044,
+      "requests_per_sec": 49.63,
+      "mean_ms": 188.76,
+      "p50_ms": 149.9,
+      "p95_ms": 372.08,
+      "p99_ms": 681.53,
+      "max_ms": 1071.62,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "replica_distribution": {
+        "api-replica-1": 100,
+        "api-replica-2": 100,
+        "api-replica-3": 100
+      }
+    },
+    {
+      "concurrency": 25,
+      "total_requests": 300,
+      "duration_s": 7.001,
+      "requests_per_sec": 42.85,
+      "mean_ms": 548.24,
+      "p50_ms": 417.68,
+      "p95_ms": 1460.73,
+      "p99_ms": 2105.4,
+      "max_ms": 3244.9,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "replica_distribution": {
+        "api-replica-1": 100,
+        "api-replica-2": 100,
+        "api-replica-3": 100
+      }
+    },
+    {
+      "concurrency": 50,
+      "total_requests": 300,
+      "duration_s": 6.004,
+      "requests_per_sec": 49.97,
+      "mean_ms": 912.76,
+      "p50_ms": 716.92,
+      "p95_ms": 2435.54,
+      "p99_ms": 3335.92,
+      "max_ms": 5115.93,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "replica_distribution": {
+        "api-replica-1": 100,
+        "api-replica-2": 100,
+        "api-replica-3": 100
+      }
+    },
+    {
+      "concurrency": 100,
+      "total_requests": 400,
+      "duration_s": 9.163,
+      "requests_per_sec": 43.65,
+      "mean_ms": 2009.57,
+      "p50_ms": 1452.43,
+      "p95_ms": 5863.33,
+      "p99_ms": 7723.76,
+      "max_ms": 9122.25,
+      "errors": 0,
+      "error_rate_pct": 0.0,
+      "replica_distribution": {
+        "api-replica-1": 133,
+        "api-replica-2": 134,
+        "api-replica-3": 133
+      }
+    }
+  ]
+}

@@ -1,0 +1,373 @@
+{
+  "project": {
+    "title": "Scalable District-Scale Crop Monitoring Pipeline on a Hybrid Cluster",
+    "institution": "MNS University of Agriculture, Multan (MNSUAM)",
+    "group": "Group 11",
+    "members": [
+      "Syed Yasir Shahbaz",
+      "Syed Ghulam Moiudin",
+      "Muhammad Junaid Khan",
+      "Muhammad Abdullah Asadullah"
+    ],
+    "instructor": "Ms. Mehak Rehman",
+    "logo_path": "assets/mnsuam_logo.png"
+  },
+  "generated_at_utc": "2026-12-25T13:52:15.798896+00:00",
+  "stac_api_url": "https://earth-search.aws.element84.com/v1",
+  "collection": "sentinel-2-l2a",
+  "polygons_file": "data/polygons/south_punjab_fields.geojson",
+  "summary": {
+    "total_districts": 5,
+    "stac_real_tiles": 5,
+    "synthetic_fallback_tiles": 0,
+    "total_size_mb": 15.26,
+    "validation_passed": true
+  },
+  "validation": {
+    "all_checks_passed": true,
+    "districts": [
+      {
+        "slug": "multan",
+        "ok": true,
+        "bands_aligned": true,
+        "fields_total": 60,
+        "fields_inside_tile": 60
+      },
+      {
+        "slug": "bahawalpur",
+        "ok": true,
+        "bands_aligned": true,
+        "fields_total": 60,
+        "fields_inside_tile": 60
+      },
+      {
+        "slug": "rahim_yar_khan",
+        "ok": true,
+        "bands_aligned": true,
+        "fields_total": 60,
+        "fields_inside_tile": 60
+      },
+      {
+        "slug": "dera_ghazi_khan",
+        "ok": true,
+        "bands_aligned": true,
+        "fields_total": 60,
+        "fields_inside_tile": 60
+      },
+      {
+        "slug": "muzaffargarh",
+        "ok": true,
+        "bands_aligned": true,
+        "fields_total": 60,
+        "fields_inside_tile": 60
+      }
+    ]
+  },
+  "districts": [
+    {
+      "district": "Multan",
+      "slug": "multan",
+      "code": "MLT",
+      "source": "stac_real",
+      "fallback_reason": null,
+      "stac_item_id": "S2A_42RYU_20261117_0_L2A",
+      "acquisition_datetime": "2026-11-17T06:00:51.318000+00:00",
+      "scene_cloud_cover_pct": 0.0,
+      "processing_baseline": "05.13",
+      "reflectance_scale": 0.0001,
+      "reflectance_offset": 0.0,
+      "stac_reported_offset": -0.1,
+      "harmonized_offset_detected": true,
+      "crs": "EPSG:32642",
+      "width": 1024,
+      "height": 1024,
+      "pixel_size_m": 10.0,
+      "bounds_utm": [
+        724270.0,
+        3324920.0,
+        734510.0,
+        3335160.0
+      ],
+      "bounds_wgs84": [
+        71.325793,
+        30.032875,
+        71.434169,
+        30.127129
+      ],
+      "transform": [
+        10.0,
+        0.0,
+        724270.0,
+        0.0,
+        -10.0,
+        3335160.0
+      ],
+      "files": {
+        "B04": "data/raw/multan/multan_B04.tif",
+        "B08": "data/raw/multan/multan_B08.tif",
+        "SCL": "data/raw/multan/multan_SCL.tif"
+      },
+      "total_size_mb": 3.096,
+      "window_cloud_pct": 0.0,
+      "window_nodata_pct": 0.0,
+      "valid_vegetation_pct": 17.81,
+      "b04_stats": {
+        "min": 107.0,
+        "max": 5473.0,
+        "mean": 1243.31,
+        "std": 600.89
+      },
+      "b08_stats": {
+        "min": 223.0,
+        "max": 6616.0,
+        "mean": 2466.42,
+        "std": 655.31
+      },
+      "approx_veg_ndvi_median": 0.6951
+    },
+    {
+      "district": "Bahawalpur",
+      "slug": "bahawalpur",
+      "code": "BWP",
+      "source": "stac_real",
+      "fallback_reason": null,
+      "stac_item_id": "S2C_42RYT_20261125_0_L2A",
+      "acquisition_datetime": "2026-11-25T06:00:59.986000+00:00",
+      "scene_cloud_cover_pct": 0.0,
+      "processing_baseline": "05.13",
+      "reflectance_scale": 0.0001,
+      "reflectance_offset": 0.0,
+      "stac_reported_offset": -0.1,
+      "harmonized_offset_detected": true,
+      "crs": "EPSG:32642",
+      "width": 1024,
+      "height": 1024,
+      "pixel_size_m": 10.0,
+      "bounds_utm": [
+        743390.0,
+        3245480.0,
+        753630.0,
+        3255720.0
+      ],
+      "bounds_wgs84": [
+        71.506088,
+        29.312863,
+        71.613794,
+        29.407215
+      ],
+      "transform": [
+        10.0,
+        0.0,
+        743390.0,
+        0.0,
+        -10.0,
+        3255720.0
+      ],
+      "files": {
+        "B04": "data/raw/bahawalpur/bahawalpur_B04.tif",
+        "B08": "data/raw/bahawalpur/bahawalpur_B08.tif",
+        "SCL": "data/raw/bahawalpur/bahawalpur_SCL.tif"
+      },
+      "total_size_mb": 3.056,
+      "window_cloud_pct": 0.0,
+      "window_nodata_pct": 0.0,
+      "valid_vegetation_pct": 16.24,
+      "b04_stats": {
+        "min": 168.0,
+        "max": 6309.0,
+        "mean": 1379.52,
+        "std": 675.95
+      },
+      "b08_stats": {
+        "min": 326.0,
+        "max": 6312.0,
+        "mean": 2586.53,
+        "std": 656.16
+      },
+      "approx_veg_ndvi_median": 0.6968
+    },
+    {
+      "district": "Rahim Yar Khan",
+      "slug": "rahim_yar_khan",
+      "code": "RYK",
+      "source": "stac_real",
+      "fallback_reason": null,
+      "stac_item_id": "S2B_42RXS_20261223_0_L2A",
+      "acquisition_datetime": "2026-12-23T06:11:15.382000+00:00",
+      "scene_cloud_cover_pct": 0.0,
+      "processing_baseline": "05.13",
+      "reflectance_scale": 0.0001,
+      "reflectance_offset": 0.0,
+      "stac_reported_offset": -0.1,
+      "harmonized_offset_detected": true,
+      "crs": "EPSG:32642",
+      "width": 1024,
+      "height": 1024,
+      "pixel_size_m": 10.0,
+      "bounds_utm": [
+        618250.0,
+        3142580.0,
+        628490.0,
+        3152820.0
+      ],
+      "bounds_wgs84": [
+        70.207161,
+        28.403309,
+        70.312816,
+        28.496688
+      ],
+      "transform": [
+        10.0,
+        0.0,
+        618250.0,
+        0.0,
+        -10.0,
+        3152820.0
+      ],
+      "files": {
+        "B04": "data/raw/rahim_yar_khan/rahim_yar_khan_B04.tif",
+        "B08": "data/raw/rahim_yar_khan/rahim_yar_khan_B08.tif",
+        "SCL": "data/raw/rahim_yar_khan/rahim_yar_khan_SCL.tif"
+      },
+      "total_size_mb": 3.07,
+      "window_cloud_pct": 0.0,
+      "window_nodata_pct": 0.0,
+      "valid_vegetation_pct": 40.38,
+      "b04_stats": {
+        "min": 1.0,
+        "max": 10654.0,
+        "mean": 1002.98,
+        "std": 557.04
+      },
+      "b08_stats": {
+        "min": 198.0,
+        "max": 7646.0,
+        "mean": 2470.52,
+        "std": 626.38
+      },
+      "approx_veg_ndvi_median": 0.6644
+    },
+    {
+      "district": "Dera Ghazi Khan",
+      "slug": "dera_ghazi_khan",
+      "code": "DGK",
+      "source": "stac_real",
+      "fallback_reason": null,
+      "stac_item_id": "S2B_42RXU_20261123_0_L2A",
+      "acquisition_datetime": "2026-11-23T06:10:47.138000+00:00",
+      "scene_cloud_cover_pct": 0.01,
+      "processing_baseline": "05.13",
+      "reflectance_scale": 0.0001,
+      "reflectance_offset": 0.0,
+      "stac_reported_offset": -0.1,
+      "harmonized_offset_detected": true,
+      "crs": "EPSG:32642",
+      "width": 1024,
+      "height": 1024,
+      "pixel_size_m": 10.0,
+      "bounds_utm": [
+        660640.0,
+        3323780.0,
+        670880.0,
+        3334020.0
+      ],
+      "bounds_wgs84": [
+        70.666025,
+        30.033136,
+        70.773832,
+        30.126895
+      ],
+      "transform": [
+        10.0,
+        0.0,
+        660640.0,
+        0.0,
+        -10.0,
+        3334020.0
+      ],
+      "files": {
+        "B04": "data/raw/dera_ghazi_khan/dera_ghazi_khan_B04.tif",
+        "B08": "data/raw/dera_ghazi_khan/dera_ghazi_khan_B08.tif",
+        "SCL": "data/raw/dera_ghazi_khan/dera_ghazi_khan_SCL.tif"
+      },
+      "total_size_mb": 3.061,
+      "window_cloud_pct": 0.02,
+      "window_nodata_pct": 0.0,
+      "valid_vegetation_pct": 8.88,
+      "b04_stats": {
+        "min": 107.0,
+        "max": 10186.0,
+        "mean": 1091.62,
+        "std": 406.46
+      },
+      "b08_stats": {
+        "min": 84.0,
+        "max": 6162.0,
+        "mean": 2156.39,
+        "std": 703.17
+      },
+      "approx_veg_ndvi_median": 0.7492
+    },
+    {
+      "district": "Muzaffargarh",
+      "slug": "muzaffargarh",
+      "code": "MZG",
+      "source": "stac_real",
+      "fallback_reason": null,
+      "stac_item_id": "S2B_42RXU_20261123_0_L2A",
+      "acquisition_datetime": "2026-11-23T06:10:47.138000+00:00",
+      "scene_cloud_cover_pct": 0.01,
+      "processing_baseline": "05.13",
+      "reflectance_scale": 0.0001,
+      "reflectance_offset": 0.0,
+      "stac_reported_offset": -0.1,
+      "harmonized_offset_detected": true,
+      "crs": "EPSG:32642",
+      "width": 1024,
+      "height": 1024,
+      "pixel_size_m": 10.0,
+      "bounds_utm": [
+        699120.0,
+        3328860.0,
+        709360.0,
+        3339100.0
+      ],
+      "bounds_wgs84": [
+        71.065863,
+        30.072968,
+        71.174063,
+        30.16703
+      ],
+      "transform": [
+        10.0,
+        0.0,
+        699120.0,
+        0.0,
+        -10.0,
+        3339100.0
+      ],
+      "files": {
+        "B04": "data/raw/muzaffargarh/muzaffargarh_B04.tif",
+        "B08": "data/raw/muzaffargarh/muzaffargarh_B08.tif",
+        "SCL": "data/raw/muzaffargarh/muzaffargarh_SCL.tif"
+      },
+      "total_size_mb": 2.977,
+      "window_cloud_pct": 0.0,
+      "window_nodata_pct": 0.0,
+      "valid_vegetation_pct": 3.51,
+      "b04_stats": {
+        "min": 228.0,
+        "max": 5947.0,
+        "mean": 1469.55,
+        "std": 463.8
+      },
+      "b08_stats": {
+        "min": 267.0,
+        "max": 7153.0,
+        "mean": 2403.17,
+        "std": 433.17
+      },
+      "approx_veg_ndvi_median": 0.7241
+    }
+  ]
+}

@@ -1,0 +1,3 @@
+18:57:19 | INFO    | Stage 1 [Tiling]: 5 districts -> 80 tiles (256x256 px) in 0.162s
+18:57:24 | INFO    | Stage 2 [Cloud Masking]: 0.0693s | Stage 3 [NDVI]: 0.7350s | Stage 4 [Zonal Stats]: 0.5882s | Raster+Vector I/O: 3.0713s
+18:57:24 | INFO    | Stage 5 [Anomaly Alerts]: 0.0063s | Total wall time: 4.6352s | Saved -> C:\Users\yasir\Downloads\south-punjab-crop-pipeline\results\serial_output.json

@@ -14,7 +14,7 @@
 | **University** | Muhammad Nawaz Sharif University of Agriculture, Multan (MNSUAM) |
 | **Course** | Parallel & Distributed Computing (Complex Computing Problem - CCP) |
 | **Group** | Group 11 |
-| **Team Members** | 1. Syed Yasir Shahbaz<br>2. Syed Ghulam Moiudin<br>3. Muhammad Junaid Khan<br>4. Muhammad Abdullah<br>5. Asadullah |
+| **Team Members** | 1. Syed Yasir Shahbaz<br>2. Syed Ghulam Moiudin<br>3. Muhammad Junaid Khan<br>4. Muhammad Abdullah<br>5. Asadullah<br>6. Muhammad Hasnain |
 | **Instructor** | Ms. Mehak Rehman |
 | **Target Region** | South Punjab, Pakistan (5 active Sentinel-2 districts; 11-district model projection) |
 | **Data Source** | Sentinel-2 L2A (`B04` Red, `B08` NIR, `SCL`) via Element84 Earth Search STAC API |

@@ -150,4 +150,4 @@ curl "http://localhost:8080/api/alerts?level=critical_stress"
 - [Week3_Proposal.md](docs/Week3_Proposal.md) — Problem statement, stakeholders, requirements, NCEAC CP-1..CP-9 mapping, team charter
 - [Week6_Design_Review.md](docs/Week6_Design_Review.md) — Mermaid & ASCII architecture, PCAM decomposition, risk register, test plan
 - [IEEE_Final_Report.tex](docs/IEEE_Final_Report.tex) & [IEEE_Final_Report.docx](docs/IEEE_Final_Report.docx) — Full IEEE report with MNSUAM logo, embedded 300-DPI plots, tables, and references
-- [Presentation_Outline.md](docs/Presentation_Outline.md) — Week 15 slide-by-slide deck & live demo script
+- [Presentation_Outline.md](docs/Presentation_Outline.md) — Week 15 slide-by-slide deck & live demo script LEADER
